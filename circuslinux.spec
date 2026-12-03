@@ -1,6 +1,6 @@
 %define name circuslinux
 %define version 1.0.3
-%define release 17
+%define release 18
 
 Summary: Cute breakout-like game
 Name: %{name}
