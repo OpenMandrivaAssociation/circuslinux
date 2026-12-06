@@ -33,7 +33,7 @@ a wall.
 
 %prep
 %setup -q
-%patch0 -p1
+%patch 0 -p1
 
 # fix EOL
 mv README-SDL.txt README-SDL.txt.msdos
